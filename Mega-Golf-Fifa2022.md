@@ -6,5 +6,7 @@ The group consists of:
 - Alexandros Diaconescu - c20447082
 
 Level Designs for #5 and #6:
+
 #5 - https://ibb.co/kgQ9XX7
+
 #6 - https://ibb.co/fdrfQHC
